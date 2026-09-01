@@ -1,7 +1,7 @@
 # 📘 Python & Data Structures – Practice Notebooks  
 
 This repository contains Jupyter notebooks for learning and practicing **Python fundamentals** and **Data Structures & Algorithms (DSA)**.  
-It is organized to help in **GATE DA 2026 preparation** and for general coding practice.  
+It is organized to help in **GATE DA 202 preparation** and for general coding practice.  
 
 ---
 
